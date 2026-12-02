@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.1](https://github.com/shigechika/aruba-central-mcp/compare/v0.11.0...v0.11.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* sync the smoke-test engine ([#80](https://github.com/shigechika/aruba-central-mcp/issues/80)) ([1595dfc](https://github.com/shigechika/aruba-central-mcp/commit/1595dfc91f22bac8a29ead110f809983013c747a))
+
 ## [0.11.0](https://github.com/shigechika/aruba-central-mcp/compare/v0.10.2...v0.11.0) (2026-11-14)
 
 
